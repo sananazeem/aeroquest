@@ -17,3 +17,14 @@ AeroQuest is an aerospace engineering project repository containing CAD models, 
 
 ## Notes
 - Generated or large artifacts such as transient simulation caches or intermediate mesh files are excluded via `.gitignore`.
+## Visual Results & Plots
+
+### Structural FEA
+| FEA Mesh | Von Mises Stress |
+| :---: | :---: |
+| ![FEA Mesh](FEA%20mesh.PNG) | ![Von Mises Stress](Vonmisses.PNG) |
+
+### Aerodynamic Polars
+| Drag vs. Lift ($C_D$ vs. $C_L$) | Lift vs. Angle of Attack ($C_L$ vs. AoA) |
+| :---: | :---: |
+| ![Cd vs Cl](CdvsCl.png) | ![Cl vs AoA](Clvsaoa.png) |
